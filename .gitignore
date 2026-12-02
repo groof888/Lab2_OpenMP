@@ -21,3 +21,4 @@ task2/data/points_*.txt
 task2/results/.*.tmp
 task2/results/hull_*.txt
 task2/results/hull_visualization.txt
+task3/task3
